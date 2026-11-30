@@ -26,13 +26,13 @@
 
 | No. |                Topic                  |           Status               |
 
-| 01 |       Variables and Data Types         |         🟡 In Progress         |
-| 02 |               Functions                |          ⬜ Upcoming           |
-| 03 |    Visibility and State Mutability     |          ⬜ Upcoming           |
-| 04 |              Constructor               |          ⬜ Upcoming           |
-| 05 |                Mapping                 |          ⬜ Upcoming           |
-| 06 |          Structs and Arrays            |          ⬜ Upcoming           |
-| 07 |               Modifiers                |          ⬜ Upcoming           |
+| 01 |       Variables and Data Types         |          🟢 Completed          |
+| 02 |               Functions                |          🟢 Completed          |
+| 03 |    Visibility and State Mutability     |          🟢 Completed          |
+| 04 |              Constructor               |          🟢 Completed          |
+| 05 |                Mapping                 |          🟢 Completed          |
+| 06 |          Structs and Arrays            |          🟢 Completed          |
+| 07 |               Modifiers                |          🟢 Completed          |
 | 08 |                 Events                 |          ⬜ Upcoming           |
 | 09 |             Error Handling             |          ⬜ Upcoming           |
 | 10 |              Inheritance               |          ⬜ Upcoming           |
